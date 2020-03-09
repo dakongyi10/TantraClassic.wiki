@@ -27,3 +27,4 @@
 <br>
 ![](http://www.jiayunkeji.com/website/ecnmk/pay/alipay.jpg)
 <br>
+![支付宝](http://www.jiayunkeji.com/website/ecnmk/pay/alipay.jpg)
