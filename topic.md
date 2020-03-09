@@ -19,8 +19,11 @@
 2020-02-07------Tom---------------------------服务器x1(3.6断电,疫情不能出门,无法开机)<br>
 2020-03-06------沈老师-------------------------服务器x1(3.10已停用)<br>
 2020-03-10------项目---------------------------服务器x1__**由Tom垫资,至此可保障三年服务器运行**<br>
-![](http://www.jiayunkeji.com/website/ecnmk/asdwqeq.png)<br>
+![](http://www.jiayunkeji.com/website/ecnmk/asdwqeq.png)
 <br>
-![](http://www.jiayunkeji.com/website/ecnmk/pay/weixin.jpg)<br>
 <br>
-![](http://www.jiayunkeji.com/website/ecnmk/pay/alipay.jpg)<br>
+![](http://www.jiayunkeji.com/website/ecnmk/pay/weixin.jpg)
+<br>
+<br>
+![](http://www.jiayunkeji.com/website/ecnmk/pay/alipay.jpg)
+<br>
