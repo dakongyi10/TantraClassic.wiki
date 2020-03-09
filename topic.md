@@ -18,7 +18,6 @@
 2020-03-06------沈老师-------------------------服务器x1(3.10已停用)<br>
 2020-03-10------项目---------------------------服务器x1(由Tom垫资)<br>
 ![](http://www.jiayunkeji.com/website/ecnmk/asdwqeq.png)<br>
-![](http://www.jiayunkeji.com/website/ecnmk/422675374.jpg)<br>
 <br>
 <br>
 <br>
