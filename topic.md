@@ -11,9 +11,9 @@
 1、公布捐助收支明细<br>
 2、为了项目能持久运营,采用无偿捐助模式(捐助不挂钩项目内容)<br>
 3、邀请项目参与者监督,请有意者联系QQ:39910381<br>
-<br>
-[微信捐赠](http://www.jiayunkeji.com/website/ecnmk/pay/weixin.jpg)
-<br>
+
+[微信捐助](http://www.jiayunkeji.com/website/ecnmk/pay/weixin.jpg)                   [支付宝捐助](http://www.jiayunkeji.com/website/ecnmk/pay/alipay.jpg)
+<br><br>
 余额:  _-1684(RMB)_<br>
 明细:<br>
 2020-02-07------Tom---------------------------服务器x1(3.6断电,疫情不能出门,无法开机)<br>
@@ -22,9 +22,6 @@
 ![](http://www.jiayunkeji.com/website/ecnmk/asdwqeq.png)
 <br>
 <br>
-![](http://www.jiayunkeji.com/website/ecnmk/pay/weixin.jpg)
 <br>
 <br>
-![](http://www.jiayunkeji.com/website/ecnmk/pay/alipay.jpg)
 <br>
-![支付宝](http://www.jiayunkeji.com/website/ecnmk/pay/alipay.jpg)
