@@ -6,20 +6,10 @@
 5、客户端(qq群内下载)或 https://pan.baidu.com/s/1hR-QdItgKNyVzMpoJYb4_Q 
 提取码：8ae6  <br>
 6、视频:https://www.bilibili.com/video/av91951345/<br>
+7、[项目说明书](http://www.jiayunkeji.com/website/doc-template/docs.html#benefits)<br>
 <br>
-**项目捐助**<br>
-1、公布捐助收支明细<br>
-2、为了项目能持久运营,采用无偿捐助模式(捐助不挂钩项目内容)<br>
-3、邀请项目参与者监督,请有意者联系QQ:39910381    [微信捐助](http://www.jiayunkeji.com/website/ecnmk/pay/weixin.jpg)                   [支付宝捐助](http://www.jiayunkeji.com/website/ecnmk/pay/alipay.jpg)
-<br><br>
-余额:  _-1684(RMB)_<br>
-明细:<br>
-2020-02-07------Tom---------------------------服务器x1(3.6断电,疫情不能出门,无法开机)<br>
-2020-03-06------沈老师-------------------------服务器x1(3.10已停用)<br>
-2020-03-10------项目---------------------------服务器x1__**由Tom垫资,至此可保障三年服务器运行**<br>
-![](http://www.jiayunkeji.com/website/ecnmk/asdwqeq.png)
-<br>
-<br>
-<br>
-<br>
-<br>
+更新历史:<br>
+2020-03-09<br>
+1/更换到更强大和稳定的服务器上<br>
+2/天堂合成幽冥概率由默认20%提高到50%<br>
+3/更详细的NPC名称<br>
